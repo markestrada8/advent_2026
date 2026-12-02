@@ -9,10 +9,16 @@ id_freqs = Counter(data)
 
 sorted_freqs = sorted(id_freqs.items(), key=lambda item: item[1], reverse=True)
 
-result = 1
+result1 = 1
 for id, freq in sorted_freqs[:3]:
-    result *= int(id)
+    result1 *= int(id)
 
-print(result)
+print(result1)
+
+result2 = 1
+for id, freq in sorted_freqs[-3:]:
+    result2 *= int(id)
+
+print(result2)
 
 
